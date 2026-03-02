@@ -1,0 +1,135 @@
+:root {
+  font-family: 'SF Pro Text', 'Segoe UI', sans-serif;
+  color: #1f2328;
+  background: #f4f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d8dee4;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+
+p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.row {
+  display: grid;
+  gap: 6px;
+}
+
+label {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+input,
+select,
+button,
+textarea {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #c4ccd4;
+  border-radius: 8px;
+  padding: 7px 8px;
+  background: #fff;
+  font-size: 12px;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #0f62fe;
+  color: #fff;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #5a6570;
+}
+
+button.ghost {
+  background: #eef2f7;
+  color: #111827;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.status {
+  font-size: 12px;
+}
+
+.status.error {
+  color: #c81e1e;
+}
+
+.status.success {
+  color: #0b6b3a;
+}
+
+.kv {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 4px 8px;
+  font-size: 11px;
+}
+
+.kv code {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,145 @@
+:root {
+  color-scheme: light;
+  font-family: 'Avenir Next', 'Segoe UI', sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #1f2933;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #f4f7ff 0%, #eef2f8 45%, #e6ebf3 100%);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 100vh;
+  padding: 12px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 16px;
+  color: #0f172a;
+}
+
+.header p {
+  margin: 4px 0 0;
+  color: #52606d;
+}
+
+.panel {
+  border: 1px solid #cdd5df;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 10px;
+}
+
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #1f2933;
+}
+
+.form-grid {
+  display: grid;
+  gap: 8px;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+}
+
+label > span {
+  color: #344051;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #b8c4d1;
+  padding: 6px 8px;
+  font: inherit;
+}
+
+input[type='color'] {
+  height: 32px;
+  padding: 2px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-row input {
+  width: 14px;
+  height: 14px;
+  margin: 0;
+}
+
+.checkbox-row span {
+  font-size: 11px;
+}
+
+.selection-ok {
+  margin: 0;
+  color: #09623b;
+}
+
+.selection-warn {
+  margin: 0;
+  color: #7c2d12;
+}
+
+.input-error {
+  margin: 0;
+  color: #991b1b;
+  font-weight: 600;
+}
+
+button {
+  cursor: pointer;
+  border-color: transparent;
+  background: linear-gradient(120deg, #0f766e, #155e75);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.status {
+  margin-top: auto;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 11px;
+}
+
+.status-info {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.status-success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-error {
+  background: #fee2e2;
+  color: #991b1b;
+}
